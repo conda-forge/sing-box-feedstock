@@ -1,5 +1,5 @@
 context:
-  version: "1.14.10"
+  version: "1.14.11"
 
 package:
   name: sing-box
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/SagerNet/sing-box/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c7c296e8fd4dea034a05faf1e6b745bf7fb3575558fdf8c76924e9113a8b7056
+  sha256: 908c737fe93e1c30c68ab3603cb0967db2b29f87027c072ca5fc26ca607336be
 
 build:
   number: 0
